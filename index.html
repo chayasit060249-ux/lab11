@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Basic</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Sarabun', 'Segoe UI', sans-serif;
+      background-color: #ffffff;
+      transition: background-color 0.5s ease;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #222;
+    }
+
+    .description {
+      text-align: center;
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 25px;
+    }
+
+    .image-grid img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+      display: block;
+    }
+
+    .image-grid img:hover {
+      transform: scale(1.07);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      opacity: 0.9;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 28px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      color: #333;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+      filter: brightness(1.1);
+    }
+
+    .btn:active {
+      transform: translateY(0px) scale(0.98);
+    }
+
+    .btn-red {
+      background-color: #ff9999;
+    }
+
+    .btn-green {
+      background-color: #99d999;
+    }
+
+    .btn-blue {
+      background-color: #3399ff;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>JavaScript Basic</h1>
+    <p class="description">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Numquam deleniti temporibus repudiandae quia facilis harum ipsa culpa
+      accusantium corrupti veniam!
+    </p>
+
+    <div class="image-grid">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="nature 1">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=400&q=80" alt="nature 2">
+      <img src="https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=400&q=80" alt="nature 3">
+      <img src="https://images.unsplash.com/photo-1440581572325-0bea30075d9d?w=400&q=80" alt="nature 4">
+    </div>
+
+    <div class="btn-group">
+      <button class="btn btn-red" onclick="changeColor('#ff9999')">สีแดง</button>
+      <button class="btn btn-green" onclick="changeColor('#99d999')">สีเขียว</button>
+      <button class="btn btn-blue" onclick="changeColor('#3399ff')">สีฟ้า</button>
+    </div>
+  </div>
+
+  <script>
+    function changeColor(color) {
+      document.body.style.backgroundColor = color;
+    }
+  </script>
+
+</body>
+</html>
